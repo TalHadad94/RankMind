@@ -1,0 +1,37 @@
+---
+title: "יצירת קשר | RankMind"
+description: "ספרו לנו על העסק שלכם. טלפון ו-WhatsApp: 055-570-8900, או השאירו פרטים ונחזור אליכם."
+permalink: /contact/
+hide_closing: true
+redirect_from:
+  - /Contact/
+  - /he/Contact/
+---
+<section class="contact">
+  <div class="wrap">
+    <div class="contact-text">
+      <h1>בואו נכיר את העסק שלכם.</h1>
+      <p>לא בטוחים מה אתם צריכים? לא יודעים אם אתם מופיעים בבינה מלאכותית או אם גוגל מפות שלכם מסודר? השאירו פרטים ונבדוק את זה יחד.</p>
+      <div class="direct">
+        <a href="tel:{{ site.phone_link }}" data-track="call"><span>טלפון</span><bdi>{{ site.phone_display }}</bdi></a>
+        <a href="{{ site.whatsapp }}" data-track="whatsapp"><span>וואטסאפ</span><bdi>{{ site.phone_display }}</bdi></a>
+        <a href="mailto:{{ site.email }}"><span>אימייל</span><bdi>{{ site.email }}</bdi></a>
+      </div>
+    </div>
+    <form id="contact-form" novalidate>
+      <div class="field"><label for="f-name">שם מלא</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="f-phone">טלפון</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required></div>
+      <div class="field"><label for="f-business">שם העסק</label><input id="f-business" name="business" autocomplete="organization" required></div>
+      <div class="field"><label for="f-area">תחום ואזור פעילות</label><input id="f-area" name="area" placeholder="לדוגמה: חשמלאי, אזור השרון"></div>
+      <div class="field"><label for="f-email">אימייל <span>(לא חובה)</span></label><input id="f-email" name="email" type="email" autocomplete="email" dir="ltr"></div>
+      <div class="field"><label for="f-site">כתובת האתר <span>(לא חובה)</span></label><input id="f-site" name="site" inputmode="url" dir="ltr"></div>
+      <div class="field wide"><label for="f-message">משהו נוסף שכדאי שנדע? <span>(לא חובה)</span></label><textarea id="f-message" name="message" rows="4"></textarea></div>
+      <div class="trap" aria-hidden="true"><label for="f-company-url">נא להשאיר ריק</label><input id="f-company-url" name="company_url" tabindex="-1" autocomplete="off"></div>
+      <div class="wide">
+        <button class="btn" type="submit">שלחו פרטים</button>
+        <p class="small-print">נשתמש בפרטים רק כדי לחזור אליכם. <a href="/privacy/">מדיניות הפרטיות</a></p>
+        <p id="form-status" role="status"></p>
+      </div>
+    </form>
+  </div>
+</section>
