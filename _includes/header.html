@@ -1,0 +1,14 @@
+<header class="top">
+    <div class="wrap">
+      <a class="logo" href="/"><img src="/static/img/logo.svg" alt="RankMind, לדף הבית" width="172" height="36"></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-word">תפריט</span></button>
+      <nav id="menu" aria-label="ראשי">
+        <a href="/ai/"{% if page.url == "/ai/" %} aria-current="page"{% endif %}>קידום בבינה מלאכותית</a>
+        <a href="/google-maps/"{% if page.url == "/google-maps/" %} aria-current="page"{% endif %}>גוגל מפות</a>
+        <a href="/services/"{% if page.url == "/services/" %} aria-current="page"{% endif %}>כל השירותים</a>
+        <a href="/pricing/"{% if page.url == "/pricing/" %} aria-current="page"{% endif %}>מחירון</a>
+        <a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>אודות</a>
+        <a class="btn small" href="/contact/">בואו נדבר</a>
+      </nav>
+    </div>
+  </header>

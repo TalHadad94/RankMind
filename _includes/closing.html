@@ -1,0 +1,12 @@
+<section class="closing">
+    <svg class="horizon" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120C330 28 860-18 1440 58V120Z" fill="currentColor"/></svg>
+    <div class="wrap">
+      <h2>{{ page.closing | default: "בואו נדבר על העסק שלכם." }}</h2>
+      <p>לא משנה אם אתם רק מתחילים או שכבר יש לכם אתר וגוגל מפות. ספרו לנו על העסק, ונבדוק יחד מה אפשר לעשות כדי שיותר לקוחות ימצאו אתכם.</p>
+      <div class="actions">
+        <a class="btn light" href="/contact/">השאירו פרטים</a>
+        <a class="btn line" href="{{ site.whatsapp }}" data-track="whatsapp">כתבו לנו בוואטסאפ</a>
+        <a class="tel" href="tel:{{ site.phone_link }}" data-track="call">או חייגו <bdi>{{ site.phone_display }}</bdi></a>
+      </div>
+    </div>
+  </section>

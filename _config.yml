@@ -1,0 +1,22 @@
+title: RankMind
+url: https://www.rankmind.net
+lang: he-IL
+phone_display: 055-570-8900
+phone_link: "+972555708900"
+whatsapp: https://wa.me/972555708900
+email: contact@rankmind.net
+analytics: G-LYD14PYVZX
+timezone: Asia/Jerusalem
+
+# Both plugins are built into GitHub Pages.
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+  - scope: { path: "static" }
+    values: { sitemap: false }
+
+exclude: [README.md, LICENSE, Gemfile, Gemfile.lock]

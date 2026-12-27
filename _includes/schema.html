@@ -1,0 +1,43 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "{{ site.url }}/#organization",
+        "name": "RankMind",
+        "alternateName": "ראנקמיינד",
+        "url": "{{ site.url }}/",
+        "logo": "{{ site.url }}/static/img/apple-touch-icon.png",
+        "slogan": "Be the Answer.",
+        "telephone": "{{ site.phone_link }}",
+        "email": "{{ site.email }}",
+        "areaServed": { "@type": "Country", "name": "Israel" },
+        "founder": { "@type": "Person", "name": "טל חדד" },
+        "sameAs": [
+          "https://www.linkedin.com/company/rankmindmarketing",
+          "https://x.com/Rank_Mind",
+          "https://www.facebook.com/profile.php?id=61577253737796",
+          "https://www.instagram.com/rank.mind/",
+          "https://www.youtube.com/@Rank_Mind"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "{{ site.url }}/#website",
+        "url": "{{ site.url }}/",
+        "name": "RankMind",
+        "inLanguage": "he-IL",
+        "publisher": { "@id": "{{ site.url }}/#organization" }
+      }{% if page.service %},
+      {
+        "@type": "Service",
+        "name": {{ page.service | jsonify }},
+        "description": {{ page.description | jsonify }},
+        "url": "{{ page.url | absolute_url }}",
+        "provider": { "@id": "{{ site.url }}/#organization" },
+        "areaServed": { "@type": "Country", "name": "Israel" }
+      }{% endif %}
+    ]
+  }
+  </script>
