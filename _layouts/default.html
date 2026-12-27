@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }}</title>
+  <title>{{ page.title }}{% if page.layout == "post" %} | RankMind{% endif %}</title>
   <meta name="description" content="{{ page.description }}">
   {% if page.noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
   <meta name="theme-color" content="#ffffff">
   <meta property="og:site_name" content="RankMind">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{% if page.layout == "post" %}article{% else %}website{% endif %}">
   <meta property="og:locale" content="he_IL">
   <meta property="og:title" content="{{ page.title }}">
   <meta property="og:description" content="{{ page.description }}">
@@ -19,6 +19,7 @@
   <meta property="og:image:alt" content="RankMind. Be the Answer.">
   <meta name="twitter:card" content="summary_large_image">
   {% if page.url == "/" %}<meta name="business-profile-verification" content="Gg7C8vuvRWbNBbE90yArNXB21cUfwpuTPgVxEwAAYIw">{% endif %}
+  <link rel="alternate" type="application/atom+xml" title="הבלוג של RankMind" href="{{ '/feed.xml' | absolute_url }}">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/static/img/apple-touch-icon.png">

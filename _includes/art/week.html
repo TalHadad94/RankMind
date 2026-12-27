@@ -1,0 +1,9 @@
+{%- comment -%} One week in hours: open Sunday to Thursday 9 to 18, Friday 9 to 13. {%- endcomment -%}
+<svg viewBox="0 0 340 174" aria-hidden="true">
+{%- for d in (0..6) -%}{%- assign y = d | times: 25 | plus: 1 -%}
+{%- for h in (0..23) -%}
+{%- assign step = h | times: 14.2 -%}{%- assign x = 327 | minus: step -%}
+{%- assign end = 18 -%}{%- if d == 5 -%}{%- assign end = 13 -%}{%- elsif d == 6 -%}{%- assign end = 0 -%}{%- endif -%}
+<rect x="{{ x }}" y="{{ y }}" width="11.500" height="21" rx="3" fill="{% if h >= 9 and h < end %}#154b8f{% else %}#fff{% endif %}"/>
+{%- endfor -%}{%- endfor -%}
+</svg>

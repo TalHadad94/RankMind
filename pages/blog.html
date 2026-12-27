@@ -1,0 +1,24 @@
+---
+title: "הבלוג של RankMind | גוגל, מפות ובינה מלאכותית לבעלי עסקים"
+description: "תשובות לשאלות שבעלי עסקים שואלים על גוגל, גוגל מפות ו-ChatGPT, עם נתונים, מקורות ודברים שאפשר לבדוק לבד."
+permalink: /blog/
+---
+<section class="page-top">
+  <div class="wrap">
+    <h1>דברים שכדאי לדעת לפני שמשלמים למישהו על קידום.</h1>
+    <p>בודקים איך גוגל, המפות והבינה המלאכותית בוחרים את מי להציג, ומסבירים בשפה פשוטה. עם מקורות, ועם בדיקות שאפשר לעשות לבד.</p>
+  </div>
+</section>
+<section class="posts">
+  <div class="wrap">
+    <ul>
+      {% for p in site.posts %}<li><a href="{{ p.url }}">
+        {% if p.art %}{% include art/{{ p.art }}.html %}{% endif %}
+        <h2>{{ p.title | replace: "ב-ChatGPT", "<span class='nb'>ב-ChatGPT</span>" }}</h2>
+        <p>{{ p.description }}</p>
+        <p class="when">{% include date.html date=p.date %}</p>
+      </a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
