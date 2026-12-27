@@ -144,6 +144,7 @@ input::placeholder{color:#64748b}
 .price h3{margin:14px 0 6px;font-size:23px}
 .price p{color:inherit;font-size:18px}
 .then{align-self:center;padding:0 18px;font:600 19px/1 var(--head);color:var(--soft)}
+.price-strip .vat,.page-top .vat{margin-top:16px;font-size:18px;font-weight:600;color:var(--ink)}
 .price-strip .more{display:inline-block;margin-top:18px}
 
 /* Closing and footer */
