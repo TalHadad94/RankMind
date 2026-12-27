@@ -1,0 +1,9 @@
+{%- comment -%} 71 answers: named first in 25, named later in 44, missing from 2. {%- endcomment -%}
+<svg viewBox="0 0 340 172" aria-hidden="true">
+{%- for i in (0..70) -%}
+{%- assign col = i | modulo: 12 | times: 28 -%}{%- assign x = 324 | minus: col -%}
+{%- assign y = i | divided_by: 12 | times: 28 | plus: 16 -%}
+{%- if i < 25 -%}{%- assign c = "#154b8f" -%}{%- elsif i < 69 -%}{%- assign c = "#7fa6d6" -%}{%- else -%}{%- assign c = "#fff" -%}{%- endif -%}
+<circle cx="{{ x }}" cy="{{ y }}" r="10" fill="{{ c }}"{% if i > 68 %} stroke="#7fa6d6" stroke-width="1.500"{% endif %}/>
+{%- endfor -%}
+</svg>

@@ -1,5 +1,6 @@
 title: RankMind
 url: https://www.rankmind.net
+description: מדריכים ותשובות לבעלי עסקים שרוצים שימצאו אותם בגוגל, במפות ובבינה מלאכותית.
 lang: he-IL
 phone_display: 055-570-8900
 phone_link: "+972555708900"
@@ -8,14 +9,17 @@ email: contact@rankmind.net
 analytics: G-LYD14PYVZX
 timezone: Asia/Jerusalem
 
-# Both plugins are built into GitHub Pages.
+# All three plugins are built into GitHub Pages.
 plugins:
   - jekyll-redirect-from
   - jekyll-sitemap
+  - jekyll-feed
 
 defaults:
   - scope: { path: "" }
     values: { layout: default }
+  - scope: { path: "", type: posts }
+    values: { layout: post }
   - scope: { path: "static" }
     values: { sitemap: false }
 

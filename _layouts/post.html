@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<article>
+  <header class="page-top post-top">
+    <div class="wrap">
+      <nav class="crumb" aria-label="מיקום באתר"><a href="/blog/">לכל המאמרים</a></nav>
+      <h1>{{ page.title | replace: "ב-ChatGPT", "<span class='nb'>ב-ChatGPT</span>" }}</h1>
+      <p class="when">צוות <bdi>RankMind</bdi>, {% include date.html date=page.date %}{% if page.updated %}. עודכן ב-{% include date.html date=page.updated %}{% endif %}</p>
+    </div>
+  </header>
+  <div class="post">
+{{ content }}
+    {% if page.sources %}<section class="sources">
+      <h2>מקורות</h2>
+      <ul>
+        {% for s in page.sources %}<li><a href="{{ s.url }}">{{ s.name }}</a></li>
+        {% endfor %}
+      </ul>
+    </section>{% endif %}
+  </div>
+</article>
+{% assign others = site.posts | where_exp: "p", "p.url != page.url" %}{% if others.size > 0 %}<aside class="next">
+  <div class="wrap">
+    <h2>עוד מהבלוג</h2>
+    {% for p in others limit: 3 %}<a href="{{ p.url }}">{{ p.title }}</a>
+    {% endfor %}
+  </div>
+</aside>{% endif %}
