@@ -9,6 +9,7 @@ It is plain HTML, CSS and JavaScript. GitHub Pages builds it with Jekyll on ever
 | `index.html`, `pages/` | The text of each page |
 | `pages/blog.html`, `_posts/` | The blog list, and one file for each article |
 | `_includes/art/` | One drawing for each article, shown on its card in the blog list |
+| `_includes/play/`, `static/js/play.js`, `static/css/play.css` | The interactive parts. A page that uses one needs `play: true` at the top |
 | `_includes/` | Header, footer, price box, closing section, structured data |
 | `_layouts/default.html` | The shell around every page |
 | `_config.yml` | Phone number, WhatsApp, email, analytics ID |

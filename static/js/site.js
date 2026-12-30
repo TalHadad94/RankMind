@@ -50,7 +50,7 @@
     var input = document.getElementById("biz");
     var showName = function () {
       var name = input.value.trim();
-      each("[data-biz]", function (n) { n.textContent = name || "העסק שלכם"; });
+      Array.prototype.forEach.call(document.querySelectorAll("[data-biz]"), function (n) { n.textContent = name || "העסק שלכם"; });
       link.href = link.getAttribute("href").split("?")[0] + (name ? "?business=" + encodeURIComponent(name) : "");
     };
     input.addEventListener("input", showName);

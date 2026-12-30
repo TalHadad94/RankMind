@@ -26,6 +26,8 @@
   <link rel="preload" href="/static/fonts/rubik-hebrew-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/assistant-hebrew-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/static/css/site.css">
+  {% if page.play %}<link rel="stylesheet" href="/static/css/play.css">
+  <script>document.documentElement.classList.add("js")</script>{% endif %}
   {% include schema.html %}
   <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.analytics }}"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ site.analytics }}');</script>
@@ -39,5 +41,6 @@
   {% unless page.hide_closing %}{% include closing.html %}{% endunless %}
   {% include footer.html %}
   <script src="/static/js/site.js" defer></script>
+  {% if page.play %}<script src="/static/js/play.js" defer></script>{% endif %}
 </body>
 </html>
