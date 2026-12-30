@@ -1,0 +1,21 @@
+<section class="spots" id="map-demo">
+  <div class="wrap" data-spots>
+    <div class="spots-text">
+      <h2>המיקום במפות משתנה לפי המקום שממנו מחפשים.</h2>
+      <p class="lead">כל עיגול הוא לקוח שמחפש מנקודה אחרת, והמספר הוא המקום שבו העסק מופיע אצלו. גררו את הסיכה, וסמנו מה מטפלים בו.</p>
+      <p class="tally" aria-live="polite"><output>0</output> <span>מתוך 63 נקודות, העסק בשלושת המקומות הראשונים</span></p>
+      <fieldset class="boosts"><legend>מה מטפלים?</legend>
+        <label><input type="checkbox" value="1.2">פרופיל מלא ומדויק</label>
+        <label><input type="checkbox" value="1.4">ביקורות אמיתיות</label>
+        <label><input type="checkbox" value="1">עמודי שירות ואזור</label>
+      </fieldset>
+      <p class="note">הדמיה פשוטה להמחשת המרחק והמתחרים. אלה לא נתונים של עסק אמיתי, וזו לא תחזית.</p>
+    </div>
+    <svg viewBox="0 0 600 470" role="group" aria-label="מפה להמחשה עם סיכה שאפשר להזיז">
+      <rect width="600" height="470" rx="22" fill="#e8f1fc"/>
+      <g fill="none" stroke="#fff"><path stroke-width="16" d="M-10 140C160 90 260 210 610 150M170-10c30 170-30 300 20 490M430-10c-30 150 40 330 0 490"/><path stroke-width="8" d="M-10 330 610 300M300-10l-20 490M-10 50 610 40"/></g>
+      <g class="dots"></g>
+      <g class="mypin" tabindex="0" role="slider" aria-label="מיקום העסק. אפשר להזיז עם החיצים" aria-valuemin="0" aria-valuemax="63" aria-valuenow="0"><circle class="halo" r="34"/><path d="M0 8C-20-16-28-28-28-42a28 28 0 0 1 56 0c0 14-8 26-28 50Z"/><circle cy="-42" r="11" fill="#fff"/></g>
+    </svg>
+  </div>
+</section>

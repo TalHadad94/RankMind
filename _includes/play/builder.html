@@ -1,0 +1,33 @@
+<section class="quick" id="quick">
+  <div class="wrap">
+    <h2>שלוש לחיצות, וההודעה אלינו מוכנה.</h2>
+    <form data-builder data-wa="{{ site.whatsapp }}">
+      <div class="picks">
+        <fieldset><legend>מה העסק?</legend>
+          <label><input type="radio" name="q1" value="עסק שנותן שירות עד הבית">שירות עד הבית</label>
+          <label><input type="radio" name="q1" value="משרד או קליניקה">משרד או קליניקה</label>
+          <label><input type="radio" name="q1" value="עסק של אוכל">אוכל</label>
+          <label><input type="radio" name="q1" value="עסק של יופי וטיפוח">יופי וטיפוח</label>
+          <label><input type="radio" name="q1" value="חנות">חנות</label>
+          <label><input type="radio" name="q1" value="עסק בתחום אחר">משהו אחר</label>
+        </fieldset>
+        <fieldset><legend>מה הכי חשוב לכם?</legend>
+          <label><input type="radio" name="q2" value="לקבל יותר שיחות">יותר שיחות</label>
+          <label><input type="radio" name="q2" value="להופיע בגוגל מפות">להופיע במפות</label>
+          <label><input type="radio" name="q2" value="להופיע ב-ChatGPT">להופיע ב-ChatGPT</label>
+          <label><input type="radio" name="q2" value="אתר חדש">אתר חדש</label>
+        </fieldset>
+        <fieldset><legend>מתי מתחילים?</legend>
+          <label><input type="radio" name="q3" value="אפשר להתחיל כמה שיותר מהר.">כמה שיותר מהר</label>
+          <label><input type="radio" name="q3" value="אפשר להתחיל בחודש הקרוב.">בחודש הקרוב</label>
+          <label><input type="radio" name="q3" value="בינתיים רק מתעניינים.">רק מתעניינים</label>
+        </fieldset>
+      </div>
+      <div class="chat">
+        <p class="bubble" aria-live="polite">היי RankMind! ההודעה נכתבת כאן לבד.</p>
+        <a class="btn" href="{{ site.whatsapp }}" data-track="whatsapp">שלחו לנו בוואטסאפ</a>
+        <p class="note">WhatsApp ייפתח עם ההודעה, ותוכלו לשנות אותה לפני השליחה.</p>
+      </div>
+    </form>
+  </div>
+</section>
